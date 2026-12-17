@@ -1,15 +1,23 @@
-#Tidbits
+# Tidbits
 
-A place to put different things
+A dumping ground for small things I make and figure others might find useful. Code, guitar, AI tooling, whatever I happen to be messing around with at the time.
 
-##Contents
+Nothing here is a proper project. Take what's useful.
 
-- resharper.jar : Keymapping for IDEA platforms based of of VS ReSharper keymappings
-- sobkotlin.jar : Color scheme based off of Son of Obsidian for VS with support for Kotlin
-- breaking_csharp: Some code we used in a Webinar with Jon Skeet showing how he can break ReSharper and C#
+## Contents
 
-## Credits
+### Guitar
 
-Son of Obsidian Kotlin support is based off of the work of Roger located at 
-http://www.aremaitchconsulting.com/2011/02/color-schemes-for-intellij-idea/
-I added support for Kotlin and created a settings file for it.
+- [guitar/streamdeck](guitar/streamdeck): A Stream Deck profile for recording guitar in GarageBand. One press to record, stop, throw away a bad take and go again. Comes with icons and a setup guide.
+
+### Claude
+
+- [claude/MultipleClaudeProfiles.md](claude/MultipleClaudeProfiles.md): How to run Claude Code and Claude Desktop side by side with separate accounts on macOS, without them stepping on each other.
+
+### Archive
+
+Old stuff from my JetBrains and .NET days, kept for nostalgia more than anything. See [archive](archive).
+
+## Licence
+
+[MIT](LICENSE). Use whatever's useful.
