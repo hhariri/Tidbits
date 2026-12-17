@@ -61,4 +61,4 @@ The `icons` folder has every key as a 144×144 PNG, numbered in layout order. `0
 
 ## Licence
 
-Use it, change it, share it. No need to ask.
+MIT, same as the rest of this repo. See [LICENSE](../../LICENSE).
